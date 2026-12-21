@@ -48,7 +48,7 @@ secretsanta --dry-run --participants-file people.txt
 ```
 
 Note that test assignments printed to the console from a test run will differ 
-from the emailed assignments of a subsequent run.
+from the emailed assignments of a later real run.
 
 Send assignments using a Gmail or other STARTTLS SMTP account:
 
