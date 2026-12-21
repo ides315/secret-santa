@@ -117,9 +117,9 @@ secretsanta --dry-run `
 ## Minimum cycle length
 
 A cycle is a chain of gift exchanges that eventually returns to the starting
-participant. For example, Alice gives to Bob and Bob gives to Alice is a two-
-person cycle. Alice gives to Bob, Bob gives to Carol, and Carol gives to Alice
-is a three-person cycle.
+participant. For example, Alice gives to Bob and Bob gives to Alice is a 
+two-person cycle. Alice gives to Bob, Bob gives to Carol, and Carol gives to 
+Alice is a three-person cycle.
 
 Use `--min-cycle` (`-c`) to control the smallest allowed gift cycle:
 
@@ -191,6 +191,9 @@ characters and are validated before sending.
 
 If a template does not begin with `Subject:`, the sender issues a warning and
 sends the emails without a subject header.
+
+If no custom message is supplied, the app sends a default Secret Santa
+message.
 
 ## SMTP configuration
 
