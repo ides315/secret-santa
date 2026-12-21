@@ -58,6 +58,10 @@ secretsanta --username santa@example.com --participants-file people.txt
 
 The password is requested interactively and hidden as it is typed.
 
+This app uses a **bring your own account** approach: you provide an SMTP
+sender account, and the app sends email on your behalf. It does not provide
+email hosting or credentials of its own.
+
 For Gmail, use an app password rather than the account password. Two-Step
 Verification must be enabled before Gmail allows creation of an app password.
 Using a separate utility email account is recommended so Secret Santa messages
