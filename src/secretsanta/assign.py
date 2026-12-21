@@ -44,12 +44,6 @@ class SecretSanta:
         'Return True if the Secret Santa pairings have been generated.'
         return self.pairings is not None
 
-    # def allowed_receivers(self, /, giver: Person) -> set[Person]:
-    #     'Return the set of allowed receivers for a given giver.'
-    #     if giver not in self.participants:
-    #         raise ValueError(f'{giver.name!r} is not a participant in this Secret Santa exchange.')
-    #     return {p for p in self.participants if p != giver and Pairing(giver, p) not in self.exclusions}
-
     def allowed_receivers(self, /) -> dict[Person, set[Person]]:
         'Return the set of allowed receivers for each giver.'
         allowed = {}
