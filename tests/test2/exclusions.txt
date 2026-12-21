@@ -1,0 +1,12 @@
+#Alice Smith -> Bob Johnson
+#Alice Smith -> Carol Williams
+#Alice Smith -> David Brown
+#Bob Johnson -> Alice Smith
+#Bob Johnson -> Carol Williams
+#Bob Johnson -> David Brown
+#Carol Williams -> Alice Smith
+#Carol Williams -> Bob Johnson
+Carol Williams -> David Brown
+#David Brown -> Alice Smith
+#David Brown -> Bob Johnson
+David Brown -> Carol Williams

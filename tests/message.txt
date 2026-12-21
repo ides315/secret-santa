@@ -1,0 +1,9 @@
+Subject: {year} Secret Santa Surprise
+
+Hello {giver.name},
+
+Keep this secret: your Secret Santa recipient is {receiver.name} ({receiver.email}).
+Please send a thoughtful gift by the end of the year.
+
+Happy gifting,
+The Secret Santa Committee

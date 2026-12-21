@@ -1,0 +1,13 @@
+pyproject.toml
+src/secret_santa.egg-info/PKG-INFO
+src/secret_santa.egg-info/SOURCES.txt
+src/secret_santa.egg-info/dependency_links.txt
+src/secret_santa.egg-info/entry_points.txt
+src/secret_santa.egg-info/top_level.txt
+src/secretsanta/__init__.py
+src/secretsanta/__main__.py
+src/secretsanta/cli.py
+src/secretsanta/emailer.py
+src/secretsanta/inputs.py
+src/secretsanta/secretsanta.py
+src/secretsanta/verifier.py

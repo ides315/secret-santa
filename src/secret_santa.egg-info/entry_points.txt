@@ -1,0 +1,2 @@
+[console_scripts]
+secret-santa = secretsanta.cli:main

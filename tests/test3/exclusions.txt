@@ -1,0 +1,6 @@
+Alice Smith -> Bob Johnson
+Carol Williams <-> David Brown
+Emma Jones -> Frank Miller
+Grace Davis <-> Henry Wilson
+Mia Jackson -> Noah White
+Victor Lewis <-> Wendy Hall
